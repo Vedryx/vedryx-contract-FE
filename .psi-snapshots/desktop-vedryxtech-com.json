@@ -1,8 +1,8 @@
 {
   "url": "https://vedryxtech.com/",
   "strategy": "desktop",
-  "fetched_at": "2026-11-30T21:57:53.658Z",
-  "lighthouse_version": "13.6.0",
+  "fetched_at": "2026-12-07T22:28:54.237Z",
+  "lighthouse_version": "13.7.0",
   "categories": {
     "performance": 100,
     "accessibility": 95,
