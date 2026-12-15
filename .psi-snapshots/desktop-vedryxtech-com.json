@@ -1,8 +1,8 @@
 {
   "url": "https://vedryxtech.com/",
   "strategy": "desktop",
-  "fetched_at": "2026-12-07T22:28:54.237Z",
-  "lighthouse_version": "13.7.0",
+  "fetched_at": "2026-12-15T06:06:44.513Z",
+  "lighthouse_version": "13.8.0",
   "categories": {
     "performance": 100,
     "accessibility": 95,
@@ -11,8 +11,8 @@
   },
   "audits": {
     "largest-contentful-paint": {
-      "score": 0.99,
-      "display_value": "0.7 s"
+      "score": 1,
+      "display_value": "0.4 s"
     },
     "cumulative-layout-shift": {
       "score": 1,

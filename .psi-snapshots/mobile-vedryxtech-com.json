@@ -1,8 +1,8 @@
 {
   "url": "https://vedryxtech.com/",
   "strategy": "mobile",
-  "fetched_at": "2026-12-07T22:28:45.490Z",
-  "lighthouse_version": "13.7.0",
+  "fetched_at": "2026-12-15T06:06:37.625Z",
+  "lighthouse_version": "13.8.0",
   "categories": {
     "performance": 99,
     "accessibility": 95,
@@ -11,8 +11,8 @@
   },
   "audits": {
     "largest-contentful-paint": {
-      "score": 1,
-      "display_value": "1.5 s"
+      "score": 0.96,
+      "display_value": "2.1 s"
     },
     "cumulative-layout-shift": {
       "score": 1,
@@ -23,11 +23,11 @@
       "display_value": "0 ms"
     },
     "speed-index": {
-      "score": 0.97,
-      "display_value": "2.5 s"
+      "score": 1,
+      "display_value": "1.5 s"
     },
     "first-contentful-paint": {
-      "score": 0.96,
+      "score": 0.95,
       "display_value": "1.5 s"
     },
     "unused-javascript": {
